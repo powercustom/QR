@@ -25,7 +25,7 @@ document.getElementById("save-contact").addEventListener("click", function () {
     "ORG:Power Stuntz\n" +
     "TITLE:Bike Garage\n" +
     "TEL;TYPE=CELL:+917887693910\n" +
-    "URL:https://aawmnt.github.io/power-stuntz/\n" +
+    "URL:https://powercustom.github.io/QR/\n" +
     "X-SOCIALPROFILE;TYPE=instagram:https://instagram.com/powerstuntz\n" +
     "END:VCARD\n";
 
