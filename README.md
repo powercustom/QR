@@ -2,7 +2,7 @@
 
 QR on the visiting card.
 
-This repository holds the **Power Stuntz** landing page (bike garage of Mohammad Noman)
+This repository holds the **Power Customz** landing page (bike garage of Mohammad Noman)
 that the visiting-card QR code opens. Plain HTML, CSS and JavaScript. No backend, no paid services.
 
 Live site: https://powercustom.github.io/QR/
@@ -15,8 +15,8 @@ Live site: https://powercustom.github.io/QR/
 | `style.css` | Colours, layout and animations |
 | `script.js` | Greeting, "Save Contact" button, fade-in |
 | `favicon.svg` | Browser tab icon |
-| `power-stuntz-qr.png` | Print-ready QR card that opens the live site |
-| `power-stuntz-qr-plain.png` | Plain black-and-white QR code |
+| `power-customz-qr.png` | Print-ready QR card that opens the live site |
+| `power-customz-qr-plain.png` | Plain black-and-white QR code |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 
 ## Contact links used
@@ -50,11 +50,11 @@ the old CSS is still saved, the page looks broken. To stop that, `index.html` lo
 with a version number:
 
 ```
-<link rel="stylesheet" href="style.css?v=3">
-<script src="script.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script src="script.js?v=4"></script>
 ```
 
-Every time you change `style.css` or `script.js`, raise the number (`v=3` -> `v=4`) in
+Every time you change `style.css` or `script.js`, raise the number (`v=4` -> `v=5`) in
 **both** lines of `index.html`. Phones then download the new files straight away, and
 visitors never need to clear their cache.
 

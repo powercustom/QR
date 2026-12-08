@@ -1,4 +1,4 @@
-/* Power Stuntz - one-screen bike garage landing page */
+/* Power Customz - one-screen bike garage landing page */
 
 :root {
   --black: #0a0a0a;
@@ -166,7 +166,7 @@ a {
   color: var(--white);
 }
 
-.brand-stuntz {
+.brand-name {
   display: block;
   font-size: clamp(72px, 17vh, 170px);
   background: linear-gradient(180deg, var(--red-bright), var(--red-dark));
@@ -441,7 +441,7 @@ a {
   }
 
   .brand-power { font-size: clamp(44px, 8.5vh, 96px); }
-  .brand-stuntz { font-size: clamp(50px, 9.5vh, 110px); }
+  .brand-name { font-size: clamp(50px, 9.5vh, 110px); }
 
   .owner { font-size: 16px; }
 

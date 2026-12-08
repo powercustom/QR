@@ -1,4 +1,4 @@
-// Power Stuntz - small page helpers
+// Power Customz - small page helpers
 
 // 1. Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -20,9 +20,9 @@ document.getElementById("save-contact").addEventListener("click", function () {
   var card =
     "BEGIN:VCARD\n" +
     "VERSION:3.0\n" +
-    "FN:Mohammad Noman (Power Stuntz)\n" +
+    "FN:Mohammad Noman (Power Customz)\n" +
     "N:Noman;Mohammad;;;\n" +
-    "ORG:Power Stuntz\n" +
+    "ORG:Power Customz\n" +
     "TITLE:Bike Garage\n" +
     "TEL;TYPE=CELL:+917887693910\n" +
     "URL:https://powercustom.github.io/QR/\n" +
@@ -32,7 +32,7 @@ document.getElementById("save-contact").addEventListener("click", function () {
   var file = new Blob([card], { type: "text/vcard" });
   var link = document.createElement("a");
   link.href = URL.createObjectURL(file);
-  link.download = "Power-Stuntz.vcf";
+  link.download = "Power-Customz.vcf";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
